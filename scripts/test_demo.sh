@@ -3,6 +3,9 @@
 # Exit on error, undefined variables, and pipeline failures
 set -euo pipefail
 
+# Ensure VidBot root is on PYTHONPATH
+export PYTHONPATH="/x2robot_v2/neo/VidBot:${PYTHONPATH:-}"
+
 # Check if the --use_graspnet flag is passed as an argument
 USE_GRASPNET=false
 if [[ "$#" -gt 0 && "$1" == "--use_graspnet" ]]; then

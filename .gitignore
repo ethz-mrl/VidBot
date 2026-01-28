@@ -18,6 +18,7 @@ datasets/labels/*
 .tmp/
 results/
 # third_party/
+third_party/
 pretrained/
 *.zip
 vis/
